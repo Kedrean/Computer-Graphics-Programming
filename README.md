@@ -1,2 +1,2 @@
-# ComputerGraphicsProgramming
- 
+# Computer Graphics Programming
+
